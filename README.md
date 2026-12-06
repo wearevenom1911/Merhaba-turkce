@@ -1,18 +1,23 @@
 # Merhaba Türkçe
 
-موقع ثابت لتعليم اللغة التركية للناطقين بالعربية. مبني باستخدام HTML5 وCSS فقط، يدعم RTL والتصميم المتجاوب، وجاهز لـ GitHub Pages.
+موقع تعليمي ثابت بثلاث لغات: العربية والإنجليزية والتركية. يتضمن مبدّل لغة فوري، ويغيّر اتجاه الصفحة تلقائياً إلى RTL للعربية وLTR للإنجليزية والتركية.
 
 ## الملفات
-- `index.html` — محتوى الصفحة والأقسام.
-- `styles.css` — الألوان والتنسيق والتجاوب.
-- لا يوجد Backend أو JavaScript أو تحليلات أو Cookies.
+- `index.html` — محتوى الصفحة.
+- `styles.css` — التصميم المتجاوب.
+- `script.js` — تبديل اللغة واتجاه الصفحة.
+- لا يوجد Backend أو تحليلات أو Cookies.
+
+## روابط التواصل
+- Instagram: https://www.instagram.com/merhaba.turkce_99
+- Facebook: https://www.facebook.com/share/1AWXLhd7hJ/
 
 ## قبل الإطلاق
-عدّلي رابط Instagram `https://www.instagram.com/merhaba.turkce/` إلى الرابط الصحيح، واستبدلي `[اسم المُدرّسة]` بالاسم المطلوب، وعدّلي البريد `hello@merhabaturkce.com` إلى بريد التواصل الفعلي.
+استبدلي الاسم المؤقت `[اسم المُدرّسة]` في النسخ الثلاث بالاسم النهائي. راجعي روابط التواصل والبريد إن أُضيف بريد رسمي.
 
-## النشر على GitHub Pages — 3 خطوات
-1. ارفعي الملفين `index.html` و`styles.css` إلى المجلد الرئيسي في المستودع.
-2. افتحي **Settings → Pages**. تحت **Build and deployment** اختاري **Deploy from a branch**، ثم الفرع `main` والمجلد `/ (root)`، واضغطي **Save**.
-3. انتظري انتهاء النشر، ثم افتحي الرابط الذي سيظهر في صفحة Pages، وغالباً يكون `https://USERNAME.github.io/Merhaba-turkce/`.
+## النشر على GitHub Pages
+1. ارفعي الملفات الثلاثة إلى المجلد الرئيسي للمستودع.
+2. افتحي **Settings → Pages**، واختاري **Deploy from a branch** ثم `main` و`/ (root)`، واضغطي **Save**.
+3. افتحي رابط الموقع الذي يظهر في صفحة Pages بعد انتهاء النشر.
 
-قد يستغرق أول نشر بضع دقائق. لا يحتاج الموقع إلى Build step أو إعدادات إضافية.
+الموقع لا يحتاج إلى Build step أو Backend.
